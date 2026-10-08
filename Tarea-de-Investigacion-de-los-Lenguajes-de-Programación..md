@@ -1,6 +1,31 @@
 # Tarea de Investigación de los Lenguajes de Programación.
 ## Integrantes: Ariana Celi, Maria Vargas y Pablo Guzñay.
 
+## Python
+| Aspecto | Información |
+|---|---|
+| Año de creación | |
+| Creador o institución | |
+| ¿Para qué fue creado? | |
+| Característica principal | |
+| ¿Para qué se utiliza actualmente? | |
+| ¿Se sigue utilizando? | Sí / No. Explique brevemente |
+| Ejemplo de uso | |
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
+
+| Aspecto | Información |
+| Año de creación |Se remonta a finales de los años 80, en 1991. |
+| Creador o institución |Guido van Rossum |
+| ¿Para qué fue creado? | Su objetivo era crear un lenguaje de programación que fuera fácil de leer y que favoreciera la productividad, evitando la 
+complejidad innecesaria de otros lenguajes de la época.|
+| Característica principal | Su sintaxis clara y su capacidad para ejecutar tareas complejas con pocas líneas de código. Una de las decisiones clave fue hacerlo código abierto, permitiendo a cualquier persona estudiarlo, mejorarlo y contribuir a su crecimiento.|
+| ¿Para qué se utiliza actualmente? |Se utiliza actualmente para para el desarrollo web, análisis y ciencia de datos, automatización de procesos, etc.|
+| ¿Se sigue utilizando? | Sí |
+| Ejemplo de uso | Se ocupa en el desarrollo web como frameworks como Django y Flask.|
+
 ##  Python
 ### Año de Creación: 
 Se remonta a finales de los años 80, en 1991.
